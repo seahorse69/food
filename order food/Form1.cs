@@ -21,70 +21,70 @@ namespace order_food
         private void comboBox2_SelectedIndexChanged(object sender, EventArgs e)
         {
         
-            if (comboBox2.SelectedIndex == 0)
+            if (select_item_p.SelectedIndex == 0)
             {
                 total = 250;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
             }
-            if (comboBox2.SelectedIndex == 1)
+            if (select_item_p.SelectedIndex == 1)
             {
                 total = 300;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
 
             }
-            if (comboBox2.SelectedIndex == 2)
+            if (select_item_p.SelectedIndex == 2)
             {
                 total = 150;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
 
             }
-            if (comboBox2.SelectedIndex == 3)
+            if (select_item_p.SelectedIndex == 3)
             {
                 total = 100;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
 
             }
-            if (comboBox2.SelectedIndex == 4)
+            if (select_item_p.SelectedIndex == 4)
             {
                 total = 250;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
 
             }
-            if (comboBox2.SelectedIndex == 5)
+            if (select_item_p.SelectedIndex == 5)
             {
                 total = 15;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
 
             }
-            if (comboBox2.SelectedIndex == 6)
+            if (select_item_p.SelectedIndex == 6)
             {
                 total = 10;
-                textBox1.Text = total.ToString();
+                price_p.Text = total.ToString();
 
             }
         }
         private void button1_Click(object sender, EventArgs e)
         {
             int q = 0;
-            q = Convert.ToInt16(textBox2.Text);
+            q = Convert.ToInt16(qua_p.Text);
             total = total * q;
-            if(checkBox1.Checked==true)
+            if(cheese_p.Checked==true)
             {
                 total += 30;
             }
-            if (checkBox2.Checked == true)
+            if (drink_p.Checked == true)
             {
                 total += 50;
             }
-            if (checkBox3.Checked == true)
+            if (paneer_p.Checked == true)
             {
                 total += 10;
             }
-            if (radioButton2.Checked == true)
+            if (take_p.Checked == true)
             {
                 total += 20;
             }
-            textBox3.Text= total.ToString();
+            amt_p.Text= total.ToString();
 
         }
 
@@ -96,50 +96,50 @@ namespace order_food
         private void button2_Click(object sender, EventArgs e)
         {
             int q = 0;
-            q = Convert.ToInt16(textBox5.Text);
+            q = Convert.ToInt16(qua_c.Text);
             total2 = total2 * q;
-            if (checkBox6.Checked == true)
+            if (cheese_c.Checked == true)
             {
                 total2 += 30;
             }
-            if (checkBox5.Checked == true)
+            if (drink_c.Checked == true)
             {
                 total2 += 50;
             }
-            if (checkBox4.Checked == true)
+            if (souc_c.Checked == true)
             {
                 total2 += 10;
             }
-            if (radioButton3.Checked == true)
+            if (take_c.Checked == true)
             {
                 total2 += 20;
             }
-            textBox4.Text = total2.ToString();
+            amt_c.Text = total2.ToString();
         }
 
         private void comboBox4_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (comboBox4.SelectedIndex == 0)
+            if (select_item_f.SelectedIndex == 0)
             {
                 total3 = 250;
-                textBox9.Text = total3.ToString();
+                price_f.Text = total3.ToString();
             }
-            if (comboBox4.SelectedIndex == 1)
+            if (select_item_f.SelectedIndex == 1)
             {
                 total3 = 300;
-                textBox9.Text = total3.ToString();
+                price_f.Text = total3.ToString();
 
             }
-            if (comboBox4.SelectedIndex == 2)
+            if (select_item_f.SelectedIndex == 2)
             {
                 total3 = 150;
-                textBox9.Text = total3.ToString();
+                price_f.Text = total3.ToString();
 
             }
-            if (comboBox4.SelectedIndex == 3)
+            if (select_item_f.SelectedIndex == 3)
             {
                 total3 = 100;
-                textBox9.Text = total3.ToString();
+                price_f.Text = total3.ToString();
 
             }
         }
@@ -147,47 +147,107 @@ namespace order_food
         private void button3_Click(object sender, EventArgs e)
         {
             int q = 0;
-            q = Convert.ToInt16(textBox8.Text);
+            q = Convert.ToInt16(qua_f.Text);
             total3 = total3 * q;
-            if (checkBox9.Checked == true)
+            if (cheese_f.Checked == true)
             {
                 total3 += 30;
             }
-            if (checkBox8.Checked == true)
+            if (drink_f.Checked == true)
             {
                 total3 += 50;
             }
-            if (checkBox7.Checked == true)
+            if (ketchp_f.Checked == true)
             {
                 total3 += 10;
             }
-            if (radioButton5.Checked == true)
+            if (take_f.Checked == true)
             {
                 total3 += 20;
             }
-            textBox7.Text = total3.ToString();
+            amt_f.Text = total3.ToString();
         }
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if(comboBox1.SelectedIndex==0)
+            if(choose_food.SelectedIndex==0)
             {
                 panel1.Visible = true;
                 panel4.Visible = false;
                 panel7.Visible = false;
             }
-            if (comboBox1.SelectedIndex == 1)
+            if (choose_food.SelectedIndex == 1)
             {
                 panel4.Visible = true;
                 panel1.Visible = false;
                 panel7.Visible = false;
             }
-            if (comboBox1.SelectedIndex == 2)
+            if (choose_food.SelectedIndex == 2)
             {
                 panel7.Visible = true;
                 panel1.Visible = false;
                 panel4.Visible = false;
             }
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            choose_food.Text = "";
+            select_item_p.Text = "";
+            select_item_c.Text = "";
+            select_item_f.Text = "";
+            price_p.Text = "";
+            price_c.Text = "";
+            price_f.Text = "";
+            qua_p.Text = "";
+            qua_c.Text = "";
+            qua_c.Text = "";
+            cheese_p.Text = "";
+            cheese_c.Text = "";
+            cheese_f.Text = "";
+            drink_p.Text = "";
+            drink_c.Text = "";
+            drink_f.Text = "";
+            paneer_p.Text = "";
+            souc_c.Text = "";
+            ketchp_f.Text = "";
+            charge_p.Text = "";
+            charge_c.Text = "";
+            charge_f.Text = "";
+            take_p.Text = "";
+            take_c.Text = "";
+            take_f.Text = "";
+            amt_p.Text = "";
+            amt_c.Text = "";
+            amt_f.Text = "";
+            panel1.Visible = false;
+            panel4.Visible = false;
+            panel7.Visible = false;
+        }
+
+        private void textBox9_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void checkBox9_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void radioButton6_CheckedChanged(object sender, EventArgs e)
+        {
+
         }
 
         private void checkBox1_CheckedChanged(object sender, EventArgs e)
@@ -197,27 +257,27 @@ namespace order_food
 
         private void comboBox3_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (comboBox3.SelectedIndex == 0)
+            if (select_item_c.SelectedIndex == 0)
             {
                 total2 = 250;
-                textBox6.Text = total2.ToString();
+                price_c.Text = total2.ToString();
             }
-            if (comboBox3.SelectedIndex == 1)
+            if (select_item_c.SelectedIndex == 1)
             {
                 total2 = 300;
-                textBox6.Text = total2.ToString();
+                price_c.Text = total2.ToString();
 
             }
-            if (comboBox3.SelectedIndex == 2)
+            if (select_item_c.SelectedIndex == 2)
             {
                 total2 = 150;
-                textBox6.Text = total2.ToString();
+                price_c.Text = total2.ToString();
 
             }
-            if (comboBox3.SelectedIndex == 3)
+            if (select_item_c.SelectedIndex == 3)
             {
                 total2 = 100;
-                textBox6.Text = total2.ToString();
+                price_c.Text = total2.ToString();
 
             }
         }
