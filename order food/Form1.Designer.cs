@@ -31,14 +31,13 @@
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.choose_food = new System.Windows.Forms.ComboBox();
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.punjabi = new System.Windows.Forms.Panel();
             this.label10 = new System.Windows.Forms.Label();
-            this.punjabi_total = new System.Windows.Forms.Button();
-            this.panel3 = new System.Windows.Forms.Panel();
+            this.type_p = new System.Windows.Forms.Panel();
             this.take_p = new System.Windows.Forms.RadioButton();
             this.charge_p = new System.Windows.Forms.RadioButton();
             this.label9 = new System.Windows.Forms.Label();
-            this.panel2 = new System.Windows.Forms.Panel();
+            this.extra_p = new System.Windows.Forms.Panel();
             this.paneer_p = new System.Windows.Forms.CheckBox();
             this.drink_p = new System.Windows.Forms.CheckBox();
             this.cheese_p = new System.Windows.Forms.CheckBox();
@@ -51,15 +50,13 @@
             this.select_item_p = new System.Windows.Forms.ComboBox();
             this.label5 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.panel4 = new System.Windows.Forms.Panel();
+            this.chinese = new System.Windows.Forms.Panel();
             this.label11 = new System.Windows.Forms.Label();
-            this.chinese_total = new System.Windows.Forms.Button();
-            this.panel5 = new System.Windows.Forms.Panel();
+            this.type_c = new System.Windows.Forms.Panel();
             this.take_c = new System.Windows.Forms.RadioButton();
             this.charge_c = new System.Windows.Forms.RadioButton();
             this.label12 = new System.Windows.Forms.Label();
-            this.panel6 = new System.Windows.Forms.Panel();
+            this.extra_c = new System.Windows.Forms.Panel();
             this.souc_c = new System.Windows.Forms.CheckBox();
             this.drink_c = new System.Windows.Forms.CheckBox();
             this.cheese_c = new System.Windows.Forms.CheckBox();
@@ -72,15 +69,13 @@
             this.select_item_c = new System.Windows.Forms.ComboBox();
             this.label16 = new System.Windows.Forms.Label();
             this.label17 = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.panel7 = new System.Windows.Forms.Panel();
+            this.fastfood = new System.Windows.Forms.Panel();
             this.label19 = new System.Windows.Forms.Label();
-            this.fastfood_total = new System.Windows.Forms.Button();
-            this.panel8 = new System.Windows.Forms.Panel();
+            this.type_f = new System.Windows.Forms.Panel();
             this.take_f = new System.Windows.Forms.RadioButton();
             this.charge_f = new System.Windows.Forms.RadioButton();
             this.label20 = new System.Windows.Forms.Label();
-            this.panel9 = new System.Windows.Forms.Panel();
+            this.extra_f = new System.Windows.Forms.Panel();
             this.ketchp_f = new System.Windows.Forms.CheckBox();
             this.drink_f = new System.Windows.Forms.CheckBox();
             this.cheese_f = new System.Windows.Forms.CheckBox();
@@ -93,18 +88,23 @@
             this.select_item_f = new System.Windows.Forms.ComboBox();
             this.label24 = new System.Windows.Forms.Label();
             this.label25 = new System.Windows.Forms.Label();
-            this.label26 = new System.Windows.Forms.Label();
-            this.Clear = new System.Windows.Forms.Button();
             this.Exit = new System.Windows.Forms.Button();
-            this.panel1.SuspendLayout();
-            this.panel3.SuspendLayout();
-            this.panel2.SuspendLayout();
-            this.panel4.SuspendLayout();
-            this.panel5.SuspendLayout();
-            this.panel6.SuspendLayout();
-            this.panel7.SuspendLayout();
-            this.panel8.SuspendLayout();
-            this.panel9.SuspendLayout();
+            this.Clear = new System.Windows.Forms.Button();
+            this.fastfood_total = new System.Windows.Forms.Button();
+            this.label26 = new System.Windows.Forms.Label();
+            this.chinese_total = new System.Windows.Forms.Button();
+            this.label18 = new System.Windows.Forms.Label();
+            this.punjabi_total = new System.Windows.Forms.Button();
+            this.label4 = new System.Windows.Forms.Label();
+            this.punjabi.SuspendLayout();
+            this.type_p.SuspendLayout();
+            this.extra_p.SuspendLayout();
+            this.chinese.SuspendLayout();
+            this.type_c.SuspendLayout();
+            this.extra_c.SuspendLayout();
+            this.fastfood.SuspendLayout();
+            this.type_f.SuspendLayout();
+            this.extra_f.SuspendLayout();
             this.SuspendLayout();
             // 
             // label1
@@ -141,26 +141,28 @@
             this.choose_food.Text = "CHOOSE";
             this.choose_food.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             // 
-            // panel1
+            // punjabi
             // 
-            this.panel1.Controls.Add(this.label10);
-            this.panel1.Controls.Add(this.punjabi_total);
-            this.panel1.Controls.Add(this.panel3);
-            this.panel1.Controls.Add(this.panel2);
-            this.panel1.Controls.Add(this.amt_p);
-            this.panel1.Controls.Add(this.qua_p);
-            this.panel1.Controls.Add(this.price_p);
-            this.panel1.Controls.Add(this.label7);
-            this.panel1.Controls.Add(this.label6);
-            this.panel1.Controls.Add(this.select_item_p);
-            this.panel1.Controls.Add(this.label5);
-            this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.label4);
-            this.panel1.Location = new System.Drawing.Point(30, 78);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(270, 474);
-            this.panel1.TabIndex = 3;
-            this.panel1.Visible = false;
+            this.punjabi.BackColor = System.Drawing.Color.Brown;
+            this.punjabi.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.punjabi.Controls.Add(this.label10);
+            this.punjabi.Controls.Add(this.punjabi_total);
+            this.punjabi.Controls.Add(this.type_p);
+            this.punjabi.Controls.Add(this.extra_p);
+            this.punjabi.Controls.Add(this.amt_p);
+            this.punjabi.Controls.Add(this.qua_p);
+            this.punjabi.Controls.Add(this.price_p);
+            this.punjabi.Controls.Add(this.label7);
+            this.punjabi.Controls.Add(this.label6);
+            this.punjabi.Controls.Add(this.select_item_p);
+            this.punjabi.Controls.Add(this.label5);
+            this.punjabi.Controls.Add(this.label3);
+            this.punjabi.Controls.Add(this.label4);
+            this.punjabi.Location = new System.Drawing.Point(30, 78);
+            this.punjabi.Name = "punjabi";
+            this.punjabi.Size = new System.Drawing.Size(270, 474);
+            this.punjabi.TabIndex = 3;
+            this.punjabi.Visible = false;
             // 
             // label10
             // 
@@ -171,29 +173,15 @@
             this.label10.TabIndex = 12;
             this.label10.Text = "TOTAL AMT :-";
             // 
-            // punjabi_total
+            // type_p
             // 
-            this.punjabi_total.Image = global::order_food.Properties.Resources.icons8_bill_30;
-            this.punjabi_total.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.punjabi_total.Location = new System.Drawing.Point(87, 379);
-            this.punjabi_total.Name = "punjabi_total";
-            this.punjabi_total.Size = new System.Drawing.Size(82, 38);
-            this.punjabi_total.TabIndex = 11;
-            this.punjabi_total.Text = "TOTAL";
-            this.punjabi_total.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.punjabi_total.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.punjabi_total.UseVisualStyleBackColor = true;
-            this.punjabi_total.Click += new System.EventHandler(this.button1_Click);
-            // 
-            // panel3
-            // 
-            this.panel3.Controls.Add(this.take_p);
-            this.panel3.Controls.Add(this.charge_p);
-            this.panel3.Controls.Add(this.label9);
-            this.panel3.Location = new System.Drawing.Point(17, 291);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(231, 82);
-            this.panel3.TabIndex = 10;
+            this.type_p.Controls.Add(this.take_p);
+            this.type_p.Controls.Add(this.charge_p);
+            this.type_p.Controls.Add(this.label9);
+            this.type_p.Location = new System.Drawing.Point(17, 291);
+            this.type_p.Name = "type_p";
+            this.type_p.Size = new System.Drawing.Size(231, 82);
+            this.type_p.TabIndex = 10;
             // 
             // take_p
             // 
@@ -226,16 +214,16 @@
             this.label9.TabIndex = 7;
             this.label9.Text = "ORDER TYPE";
             // 
-            // panel2
+            // extra_p
             // 
-            this.panel2.Controls.Add(this.paneer_p);
-            this.panel2.Controls.Add(this.drink_p);
-            this.panel2.Controls.Add(this.cheese_p);
-            this.panel2.Controls.Add(this.label8);
-            this.panel2.Location = new System.Drawing.Point(17, 182);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(231, 97);
-            this.panel2.TabIndex = 9;
+            this.extra_p.Controls.Add(this.paneer_p);
+            this.extra_p.Controls.Add(this.drink_p);
+            this.extra_p.Controls.Add(this.cheese_p);
+            this.extra_p.Controls.Add(this.label8);
+            this.extra_p.Location = new System.Drawing.Point(17, 182);
+            this.extra_p.Name = "extra_p";
+            this.extra_p.Size = new System.Drawing.Size(231, 97);
+            this.extra_p.TabIndex = 9;
             // 
             // paneer_p
             // 
@@ -358,38 +346,28 @@
             this.label3.TabIndex = 0;
             this.label3.Text = "PUNJABI";
             // 
-            // label4
+            // chinese
             // 
-            this.label4.AutoSize = true;
-            this.label4.Image = global::order_food.Properties.Resources.WhatsApp_Image_2026_08_11_at_10_39_54_PM__3__removebg_preview;
-            this.label4.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.label4.Location = new System.Drawing.Point(178, 6);
-            this.label4.MaximumSize = new System.Drawing.Size(100, 100);
-            this.label4.MinimumSize = new System.Drawing.Size(70, 70);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(70, 70);
-            this.label4.TabIndex = 4;
-            // 
-            // panel4
-            // 
-            this.panel4.Controls.Add(this.label11);
-            this.panel4.Controls.Add(this.chinese_total);
-            this.panel4.Controls.Add(this.panel5);
-            this.panel4.Controls.Add(this.panel6);
-            this.panel4.Controls.Add(this.amt_c);
-            this.panel4.Controls.Add(this.qua_c);
-            this.panel4.Controls.Add(this.price_c);
-            this.panel4.Controls.Add(this.label14);
-            this.panel4.Controls.Add(this.label15);
-            this.panel4.Controls.Add(this.select_item_c);
-            this.panel4.Controls.Add(this.label16);
-            this.panel4.Controls.Add(this.label17);
-            this.panel4.Controls.Add(this.label18);
-            this.panel4.Location = new System.Drawing.Point(498, 78);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(270, 474);
-            this.panel4.TabIndex = 4;
-            this.panel4.Visible = false;
+            this.chinese.BackColor = System.Drawing.Color.Teal;
+            this.chinese.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.chinese.Controls.Add(this.label11);
+            this.chinese.Controls.Add(this.chinese_total);
+            this.chinese.Controls.Add(this.type_c);
+            this.chinese.Controls.Add(this.extra_c);
+            this.chinese.Controls.Add(this.amt_c);
+            this.chinese.Controls.Add(this.qua_c);
+            this.chinese.Controls.Add(this.price_c);
+            this.chinese.Controls.Add(this.label14);
+            this.chinese.Controls.Add(this.label15);
+            this.chinese.Controls.Add(this.select_item_c);
+            this.chinese.Controls.Add(this.label16);
+            this.chinese.Controls.Add(this.label17);
+            this.chinese.Controls.Add(this.label18);
+            this.chinese.Location = new System.Drawing.Point(498, 78);
+            this.chinese.Name = "chinese";
+            this.chinese.Size = new System.Drawing.Size(270, 474);
+            this.chinese.TabIndex = 4;
+            this.chinese.Visible = false;
             // 
             // label11
             // 
@@ -400,29 +378,15 @@
             this.label11.TabIndex = 12;
             this.label11.Text = "TOTAL AMT :-";
             // 
-            // chinese_total
+            // type_c
             // 
-            this.chinese_total.Image = global::order_food.Properties.Resources.icons8_bill_30;
-            this.chinese_total.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.chinese_total.Location = new System.Drawing.Point(87, 379);
-            this.chinese_total.Name = "chinese_total";
-            this.chinese_total.Size = new System.Drawing.Size(82, 38);
-            this.chinese_total.TabIndex = 11;
-            this.chinese_total.Text = "TOTAL";
-            this.chinese_total.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.chinese_total.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.chinese_total.UseVisualStyleBackColor = true;
-            this.chinese_total.Click += new System.EventHandler(this.button2_Click);
-            // 
-            // panel5
-            // 
-            this.panel5.Controls.Add(this.take_c);
-            this.panel5.Controls.Add(this.charge_c);
-            this.panel5.Controls.Add(this.label12);
-            this.panel5.Location = new System.Drawing.Point(17, 291);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(231, 82);
-            this.panel5.TabIndex = 10;
+            this.type_c.Controls.Add(this.take_c);
+            this.type_c.Controls.Add(this.charge_c);
+            this.type_c.Controls.Add(this.label12);
+            this.type_c.Location = new System.Drawing.Point(17, 291);
+            this.type_c.Name = "type_c";
+            this.type_c.Size = new System.Drawing.Size(231, 82);
+            this.type_c.TabIndex = 10;
             // 
             // take_c
             // 
@@ -455,16 +419,16 @@
             this.label12.TabIndex = 7;
             this.label12.Text = "ORDER TYPE";
             // 
-            // panel6
+            // extra_c
             // 
-            this.panel6.Controls.Add(this.souc_c);
-            this.panel6.Controls.Add(this.drink_c);
-            this.panel6.Controls.Add(this.cheese_c);
-            this.panel6.Controls.Add(this.label13);
-            this.panel6.Location = new System.Drawing.Point(17, 182);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(231, 97);
-            this.panel6.TabIndex = 9;
+            this.extra_c.Controls.Add(this.souc_c);
+            this.extra_c.Controls.Add(this.drink_c);
+            this.extra_c.Controls.Add(this.cheese_c);
+            this.extra_c.Controls.Add(this.label13);
+            this.extra_c.Location = new System.Drawing.Point(17, 182);
+            this.extra_c.Name = "extra_c";
+            this.extra_c.Size = new System.Drawing.Size(231, 97);
+            this.extra_c.TabIndex = 9;
             // 
             // souc_c
             // 
@@ -582,38 +546,29 @@
             this.label17.TabIndex = 0;
             this.label17.Text = "CHINESE";
             // 
-            // label18
+            // fastfood
             // 
-            this.label18.AutoSize = true;
-            this.label18.Image = global::order_food.Properties.Resources.icons8_noodles_70;
-            this.label18.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.label18.Location = new System.Drawing.Point(178, 6);
-            this.label18.MaximumSize = new System.Drawing.Size(100, 100);
-            this.label18.MinimumSize = new System.Drawing.Size(70, 70);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(70, 70);
-            this.label18.TabIndex = 4;
-            // 
-            // panel7
-            // 
-            this.panel7.Controls.Add(this.label19);
-            this.panel7.Controls.Add(this.fastfood_total);
-            this.panel7.Controls.Add(this.panel8);
-            this.panel7.Controls.Add(this.panel9);
-            this.panel7.Controls.Add(this.amt_f);
-            this.panel7.Controls.Add(this.qua_f);
-            this.panel7.Controls.Add(this.price_f);
-            this.panel7.Controls.Add(this.label22);
-            this.panel7.Controls.Add(this.label23);
-            this.panel7.Controls.Add(this.select_item_f);
-            this.panel7.Controls.Add(this.label24);
-            this.panel7.Controls.Add(this.label25);
-            this.panel7.Controls.Add(this.label26);
-            this.panel7.Location = new System.Drawing.Point(924, 78);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(270, 474);
-            this.panel7.TabIndex = 13;
-            this.panel7.Visible = false;
+            this.fastfood.BackColor = System.Drawing.Color.Gray;
+            this.fastfood.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.fastfood.Controls.Add(this.label19);
+            this.fastfood.Controls.Add(this.fastfood_total);
+            this.fastfood.Controls.Add(this.type_f);
+            this.fastfood.Controls.Add(this.extra_f);
+            this.fastfood.Controls.Add(this.amt_f);
+            this.fastfood.Controls.Add(this.qua_f);
+            this.fastfood.Controls.Add(this.price_f);
+            this.fastfood.Controls.Add(this.label22);
+            this.fastfood.Controls.Add(this.label23);
+            this.fastfood.Controls.Add(this.select_item_f);
+            this.fastfood.Controls.Add(this.label24);
+            this.fastfood.Controls.Add(this.label25);
+            this.fastfood.Controls.Add(this.label26);
+            this.fastfood.Location = new System.Drawing.Point(924, 78);
+            this.fastfood.Name = "fastfood";
+            this.fastfood.Size = new System.Drawing.Size(270, 474);
+            this.fastfood.TabIndex = 13;
+            this.fastfood.Visible = false;
+            this.fastfood.Paint += new System.Windows.Forms.PaintEventHandler(this.panel7_Paint);
             // 
             // label19
             // 
@@ -624,29 +579,15 @@
             this.label19.TabIndex = 12;
             this.label19.Text = "TOTAL AMT :-";
             // 
-            // fastfood_total
+            // type_f
             // 
-            this.fastfood_total.Image = global::order_food.Properties.Resources.icons8_bill_30;
-            this.fastfood_total.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.fastfood_total.Location = new System.Drawing.Point(87, 379);
-            this.fastfood_total.Name = "fastfood_total";
-            this.fastfood_total.Size = new System.Drawing.Size(82, 38);
-            this.fastfood_total.TabIndex = 11;
-            this.fastfood_total.Text = "TOTAL";
-            this.fastfood_total.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.fastfood_total.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.fastfood_total.UseVisualStyleBackColor = true;
-            this.fastfood_total.Click += new System.EventHandler(this.button3_Click);
-            // 
-            // panel8
-            // 
-            this.panel8.Controls.Add(this.take_f);
-            this.panel8.Controls.Add(this.charge_f);
-            this.panel8.Controls.Add(this.label20);
-            this.panel8.Location = new System.Drawing.Point(17, 291);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(231, 82);
-            this.panel8.TabIndex = 10;
+            this.type_f.Controls.Add(this.take_f);
+            this.type_f.Controls.Add(this.charge_f);
+            this.type_f.Controls.Add(this.label20);
+            this.type_f.Location = new System.Drawing.Point(17, 291);
+            this.type_f.Name = "type_f";
+            this.type_f.Size = new System.Drawing.Size(231, 82);
+            this.type_f.TabIndex = 10;
             // 
             // take_f
             // 
@@ -680,16 +621,16 @@
             this.label20.TabIndex = 7;
             this.label20.Text = "ORDER TYPE";
             // 
-            // panel9
+            // extra_f
             // 
-            this.panel9.Controls.Add(this.ketchp_f);
-            this.panel9.Controls.Add(this.drink_f);
-            this.panel9.Controls.Add(this.cheese_f);
-            this.panel9.Controls.Add(this.label21);
-            this.panel9.Location = new System.Drawing.Point(17, 182);
-            this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(231, 97);
-            this.panel9.TabIndex = 9;
+            this.extra_f.Controls.Add(this.ketchp_f);
+            this.extra_f.Controls.Add(this.drink_f);
+            this.extra_f.Controls.Add(this.cheese_f);
+            this.extra_f.Controls.Add(this.label21);
+            this.extra_f.Location = new System.Drawing.Point(17, 182);
+            this.extra_f.Name = "extra_f";
+            this.extra_f.Size = new System.Drawing.Size(231, 97);
+            this.extra_f.TabIndex = 9;
             // 
             // ketchp_f
             // 
@@ -800,7 +741,7 @@
             // label25
             // 
             this.label25.AutoSize = true;
-            this.label25.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.label25.BackColor = System.Drawing.Color.Teal;
             this.label25.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label25.ForeColor = System.Drawing.SystemColors.ControlLightLight;
             this.label25.Location = new System.Drawing.Point(3, 31);
@@ -808,6 +749,46 @@
             this.label25.Size = new System.Drawing.Size(128, 24);
             this.label25.TabIndex = 0;
             this.label25.Text = "FAST FOOD";
+            // 
+            // Exit
+            // 
+            this.Exit.Font = new System.Drawing.Font("Arial", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Exit.Image = global::order_food.Properties.Resources.icons8_exit_40;
+            this.Exit.Location = new System.Drawing.Point(699, 568);
+            this.Exit.Name = "Exit";
+            this.Exit.Size = new System.Drawing.Size(106, 55);
+            this.Exit.TabIndex = 15;
+            this.Exit.Text = "EXIT";
+            this.Exit.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.Exit.UseVisualStyleBackColor = true;
+            this.Exit.Click += new System.EventHandler(this.button5_Click);
+            // 
+            // Clear
+            // 
+            this.Clear.Font = new System.Drawing.Font("Arial", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Clear.Image = global::order_food.Properties.Resources.icons8_clean_48;
+            this.Clear.Location = new System.Drawing.Point(457, 568);
+            this.Clear.Name = "Clear";
+            this.Clear.Size = new System.Drawing.Size(106, 55);
+            this.Clear.TabIndex = 14;
+            this.Clear.Text = "CLEAR";
+            this.Clear.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.Clear.UseVisualStyleBackColor = true;
+            this.Clear.Click += new System.EventHandler(this.button4_Click);
+            // 
+            // fastfood_total
+            // 
+            this.fastfood_total.Image = global::order_food.Properties.Resources.icons8_bill_30;
+            this.fastfood_total.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.fastfood_total.Location = new System.Drawing.Point(87, 379);
+            this.fastfood_total.Name = "fastfood_total";
+            this.fastfood_total.Size = new System.Drawing.Size(82, 38);
+            this.fastfood_total.TabIndex = 11;
+            this.fastfood_total.Text = "TOTAL";
+            this.fastfood_total.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.fastfood_total.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.fastfood_total.UseVisualStyleBackColor = true;
+            this.fastfood_total.Click += new System.EventHandler(this.button3_Click);
             // 
             // label26
             // 
@@ -821,25 +802,57 @@
             this.label26.Size = new System.Drawing.Size(70, 70);
             this.label26.TabIndex = 4;
             // 
-            // Clear
+            // chinese_total
             // 
-            this.Clear.Location = new System.Drawing.Point(446, 578);
-            this.Clear.Name = "Clear";
-            this.Clear.Size = new System.Drawing.Size(75, 23);
-            this.Clear.TabIndex = 14;
-            this.Clear.Text = "CLEAR";
-            this.Clear.UseVisualStyleBackColor = true;
-            this.Clear.Click += new System.EventHandler(this.button4_Click);
+            this.chinese_total.Image = global::order_food.Properties.Resources.icons8_bill_30;
+            this.chinese_total.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.chinese_total.Location = new System.Drawing.Point(87, 379);
+            this.chinese_total.Name = "chinese_total";
+            this.chinese_total.Size = new System.Drawing.Size(82, 38);
+            this.chinese_total.TabIndex = 11;
+            this.chinese_total.Text = "TOTAL";
+            this.chinese_total.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.chinese_total.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.chinese_total.UseVisualStyleBackColor = true;
+            this.chinese_total.Click += new System.EventHandler(this.button2_Click);
             // 
-            // Exit
+            // label18
             // 
-            this.Exit.Location = new System.Drawing.Point(743, 578);
-            this.Exit.Name = "Exit";
-            this.Exit.Size = new System.Drawing.Size(75, 23);
-            this.Exit.TabIndex = 15;
-            this.Exit.Text = "EXIT";
-            this.Exit.UseVisualStyleBackColor = true;
-            this.Exit.Click += new System.EventHandler(this.button5_Click);
+            this.label18.AutoSize = true;
+            this.label18.Image = global::order_food.Properties.Resources.icons8_noodles_70;
+            this.label18.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.label18.Location = new System.Drawing.Point(178, 6);
+            this.label18.MaximumSize = new System.Drawing.Size(100, 100);
+            this.label18.MinimumSize = new System.Drawing.Size(70, 70);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(70, 70);
+            this.label18.TabIndex = 4;
+            // 
+            // punjabi_total
+            // 
+            this.punjabi_total.Image = global::order_food.Properties.Resources.icons8_bill_30;
+            this.punjabi_total.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.punjabi_total.Location = new System.Drawing.Point(87, 379);
+            this.punjabi_total.Name = "punjabi_total";
+            this.punjabi_total.Size = new System.Drawing.Size(82, 38);
+            this.punjabi_total.TabIndex = 11;
+            this.punjabi_total.Text = "TOTAL";
+            this.punjabi_total.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.punjabi_total.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.punjabi_total.UseVisualStyleBackColor = true;
+            this.punjabi_total.Click += new System.EventHandler(this.button1_Click);
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Image = global::order_food.Properties.Resources.WhatsApp_Image_2026_08_11_at_10_39_54_PM__3__removebg_preview;
+            this.label4.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.label4.Location = new System.Drawing.Point(178, 6);
+            this.label4.MaximumSize = new System.Drawing.Size(100, 100);
+            this.label4.MinimumSize = new System.Drawing.Size(70, 70);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(70, 70);
+            this.label4.TabIndex = 4;
             // 
             // Form1
             // 
@@ -848,33 +861,33 @@
             this.ClientSize = new System.Drawing.Size(1300, 635);
             this.Controls.Add(this.Exit);
             this.Controls.Add(this.Clear);
-            this.Controls.Add(this.panel7);
-            this.Controls.Add(this.panel4);
+            this.Controls.Add(this.fastfood);
+            this.Controls.Add(this.chinese);
             this.Controls.Add(this.choose_food);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.panel1);
+            this.Controls.Add(this.punjabi);
             this.Name = "Form1";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
-            this.panel5.ResumeLayout(false);
-            this.panel5.PerformLayout();
-            this.panel6.ResumeLayout(false);
-            this.panel6.PerformLayout();
-            this.panel7.ResumeLayout(false);
-            this.panel7.PerformLayout();
-            this.panel8.ResumeLayout(false);
-            this.panel8.PerformLayout();
-            this.panel9.ResumeLayout(false);
-            this.panel9.PerformLayout();
+            this.punjabi.ResumeLayout(false);
+            this.punjabi.PerformLayout();
+            this.type_p.ResumeLayout(false);
+            this.type_p.PerformLayout();
+            this.extra_p.ResumeLayout(false);
+            this.extra_p.PerformLayout();
+            this.chinese.ResumeLayout(false);
+            this.chinese.PerformLayout();
+            this.type_c.ResumeLayout(false);
+            this.type_c.PerformLayout();
+            this.extra_c.ResumeLayout(false);
+            this.extra_c.PerformLayout();
+            this.fastfood.ResumeLayout(false);
+            this.fastfood.PerformLayout();
+            this.type_f.ResumeLayout(false);
+            this.type_f.PerformLayout();
+            this.extra_f.ResumeLayout(false);
+            this.extra_f.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -885,7 +898,7 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.ComboBox choose_food;
-        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Panel punjabi;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.ComboBox select_item_p;
@@ -894,26 +907,26 @@
         private System.Windows.Forms.TextBox qua_p;
         private System.Windows.Forms.TextBox price_p;
         private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel extra_p;
         private System.Windows.Forms.CheckBox paneer_p;
         private System.Windows.Forms.CheckBox drink_p;
         private System.Windows.Forms.CheckBox cheese_p;
         private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Panel type_p;
         private System.Windows.Forms.RadioButton take_p;
         private System.Windows.Forms.RadioButton charge_p;
         private System.Windows.Forms.Button punjabi_total;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.TextBox amt_p;
-        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.Panel chinese;
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Button chinese_total;
-        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.Panel type_c;
         private System.Windows.Forms.RadioButton take_c;
         private System.Windows.Forms.RadioButton charge_c;
         private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.Panel panel6;
+        private System.Windows.Forms.Panel extra_c;
         private System.Windows.Forms.CheckBox souc_c;
         private System.Windows.Forms.CheckBox drink_c;
         private System.Windows.Forms.CheckBox cheese_c;
@@ -927,14 +940,14 @@
         private System.Windows.Forms.Label label16;
         private System.Windows.Forms.Label label17;
         private System.Windows.Forms.Label label18;
-        private System.Windows.Forms.Panel panel7;
+        private System.Windows.Forms.Panel fastfood;
         private System.Windows.Forms.Label label19;
         private System.Windows.Forms.Button fastfood_total;
-        private System.Windows.Forms.Panel panel8;
+        private System.Windows.Forms.Panel type_f;
         private System.Windows.Forms.RadioButton take_f;
         private System.Windows.Forms.RadioButton charge_f;
         private System.Windows.Forms.Label label20;
-        private System.Windows.Forms.Panel panel9;
+        private System.Windows.Forms.Panel extra_f;
         private System.Windows.Forms.CheckBox ketchp_f;
         private System.Windows.Forms.CheckBox drink_f;
         private System.Windows.Forms.CheckBox cheese_f;

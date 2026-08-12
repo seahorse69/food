@@ -17,7 +17,7 @@ namespace order_food
         {
             InitializeComponent();
         }
-
+        // PUNJABI FOOD SELECTION TYPE
         private void comboBox2_SelectedIndexChanged(object sender, EventArgs e)
         {
         
@@ -63,6 +63,8 @@ namespace order_food
 
             }
         }
+
+        // TOTAL AMOUNT CALCULATION OF PUNJABI FOOD
         private void button1_Click(object sender, EventArgs e)
         {
             int q = 0;
@@ -93,6 +95,7 @@ namespace order_food
 
         }
 
+        // TOTAL AMOUNT CALCULATION OF CHINESE FOOD
         private void button2_Click(object sender, EventArgs e)
         {
             int q = 0;
@@ -116,7 +119,7 @@ namespace order_food
             }
             amt_c.Text = total2.ToString();
         }
-
+        // FAST FOOD SELECTION TYPE
         private void comboBox4_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (select_item_f.SelectedIndex == 0)
@@ -144,6 +147,7 @@ namespace order_food
             }
         }
 
+        // TOTAL AMOUNT CALCULATION OF FAST FOOD
         private void button3_Click(object sender, EventArgs e)
         {
             int q = 0;
@@ -168,25 +172,26 @@ namespace order_food
             amt_f.Text = total3.ToString();
         }
 
+        // CHOOSE TYPE VISIBILITY
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             if(choose_food.SelectedIndex==0)
             {
-                panel1.Visible = true;
-                panel4.Visible = false;
-                panel7.Visible = false;
+                punjabi.Visible = true;
+                chinese.Visible = false;
+                fastfood.Visible = false;
             }
             if (choose_food.SelectedIndex == 1)
             {
-                panel4.Visible = true;
-                panel1.Visible = false;
-                panel7.Visible = false;
+                chinese.Visible = true;
+                punjabi.Visible = false;
+                fastfood.Visible = false;
             }
             if (choose_food.SelectedIndex == 2)
             {
-                panel7.Visible = true;
-                panel1.Visible = false;
-                panel4.Visible = false;
+                fastfood.Visible = true;
+                punjabi.Visible = false;
+                chinese.Visible = false;
             }
         }
 
@@ -194,12 +199,13 @@ namespace order_food
         {
 
         }
-
+        // EXIT BUTTON
         private void button5_Click(object sender, EventArgs e)
         {
             this.Close();
         }
 
+        // Clear all the fields and reset the form
         private void button4_Click(object sender, EventArgs e)
         {
             choose_food.Text = "";
@@ -230,9 +236,9 @@ namespace order_food
             amt_p.Text = "";
             amt_c.Text = "";
             amt_f.Text = "";
-            panel1.Visible = false;
-            panel4.Visible = false;
-            panel7.Visible = false;
+            punjabi.Visible = false;
+            chinese.Visible = false;
+            fastfood.Visible = false;
         }
 
         private void textBox9_TextChanged(object sender, EventArgs e)
@@ -250,11 +256,16 @@ namespace order_food
 
         }
 
-        private void checkBox1_CheckedChanged(object sender, EventArgs e)
+        private void panel7_Paint(object sender, PaintEventArgs e)
         {
 
         }
 
+        private void checkBox1_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+        // CHINESE FOOD SELECTION TYPE
         private void comboBox3_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (select_item_c.SelectedIndex == 0)
